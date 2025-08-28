@@ -1,0 +1,30 @@
+[{
+  "_id": {
+    "$oid": "68af98af919cb1152f55b671"
+  },
+  "titulo": "Inception",
+  "director": "Christopher Nolan",
+  "año": 2010,
+  "genero": "Ciencia Ficción",
+  "rating": 8.8
+},
+{
+  "_id": {
+    "$oid": "68af98af919cb1152f55b672"
+  },
+  "titulo": "The Matrix",
+  "director": "Lana y Lilly Wachowski",
+  "año": 1999,
+  "genero": "Acción",
+  "rating": 8.7
+},
+{
+  "_id": {
+    "$oid": "68af98af919cb1152f55b673"
+  },
+  "titulo": "Interstellar",
+  "director": "Christopher Nolan",
+  "año": 2014,
+  "genero": "Ciencia Ficción",
+  "rating": 8.6
+}]
